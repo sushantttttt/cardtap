@@ -1,8 +1,8 @@
 Quick Setup
 
 # 1. Clone the repository
-git clone https://github.com/yourusername/repo-name.git
-cd repo-name
+git clone https://github.com/sushantttttt/cardtap.git
+cd cardtap
 
 # 2. Install dependencies
 npm install
